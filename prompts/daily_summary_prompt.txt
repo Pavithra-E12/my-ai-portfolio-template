@@ -1,0 +1,4 @@
+Write one concise paragraph summarising the flagged activity for the specified day.
+Use only the supplied aggregate values. Mention the flagged count, total amount, risk distribution,
+and notable triggered rules/categories when useful. Do not infer intent or accuse any customer.
+Do not calculate or alter counts/totals; they have already been computed with Pandas.

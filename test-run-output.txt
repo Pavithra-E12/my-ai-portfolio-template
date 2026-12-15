@@ -1,0 +1,28 @@
+
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
+test_0559_triggers_night_rule (test_transaction_rules.TransactionRuleTests.test_0559_triggers_night_rule) ... ok
+test_0600_does_not_trigger_night_rule (test_transaction_rules.TransactionRuleTests.test_0600_does_not_trigger_night_rule) ... ok
+test_2200_triggers_night_rule (test_transaction_rules.TransactionRuleTests.test_2200_triggers_night_rule) ... ok
+test_above_five_times_triggers (test_transaction_rules.TransactionRuleTests.test_above_five_times_triggers) ... ok
+test_city_comparison_case_insensitive (test_transaction_rules.TransactionRuleTests.test_city_comparison_case_insensitive) ... ok
+test_different_city_triggers (test_transaction_rules.TransactionRuleTests.test_different_city_triggers) ... ok
+test_empty_invalid_amount_and_duplicate_id_rejected (test_transaction_rules.TransactionRuleTests.test_empty_invalid_amount_and_duplicate_id_rejected) ... ok
+test_exactly_five_times_does_not_trigger (test_transaction_rules.TransactionRuleTests.test_exactly_five_times_does_not_trigger) ... ok
+test_missing_column_rejected (test_transaction_rules.TransactionRuleTests.test_missing_column_rejected) ... ok
+test_no_rules_means_not_flagged (test_transaction_rules.TransactionRuleTests.test_no_rules_means_not_flagged) ... ok
+test_single_transaction_customer (test_transaction_rules.TransactionRuleTests.test_single_transaction_customer) ... ok
+test_three_rules_means_high (test_transaction_rules.TransactionRuleTests.test_three_rules_means_high) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.096s
+
+OK
