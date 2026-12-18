@@ -1,0 +1,8 @@
+
+Transaction ID: TXN1001
+Customer ID: CUST101
+Date and Time: 2026-12-01 14:30:00
+Amount: 2500
+Merchant Category: Shopping
+Transaction City: Chennai
+Home City: Chennai

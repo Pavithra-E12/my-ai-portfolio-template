@@ -1,0 +1,8 @@
+
+Transaction ID: TXN1004
+Customer ID: CUST103
+Date and Time: 2026-12-04 10:20:00
+Amount: 1200
+Merchant Category: Groceries
+Transaction City: Coimbatore
+Home City: Coimbatore

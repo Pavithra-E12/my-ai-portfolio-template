@@ -1,0 +1,8 @@
+
+Transaction ID: TXN1002
+Customer ID: CUST102
+Date and Time: 2026-12-02 23:15:00
+Amount: 8500
+Merchant Category: Electronics
+Transaction City: Chennai
+Home City: Chennai

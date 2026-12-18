@@ -1,0 +1,8 @@
+
+Transaction ID: TXN1003
+Customer ID: CUST101
+Date and Time: 2026-12-03 02:45:00
+Amount: 18000
+Merchant Category: Travel
+Transaction City: Mumbai
+Home City: Chennai
