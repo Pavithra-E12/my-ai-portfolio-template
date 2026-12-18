@@ -1,4 +1,4 @@
-# Prompt 01: <short title>
+# Prompt 01: Resume Creation
 
 **Task:** what I wanted the AI to do
 To create a resume
