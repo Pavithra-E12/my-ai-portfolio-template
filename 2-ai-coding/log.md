@@ -1,29 +1,83 @@
-
 # AI Coding and Debugging Log
 
 ## Project: Suspicious Transaction Explainer
 
 ### 1. AI-Assisted Coding
-- Used AI assistance to develop Python code for transaction analysis.
-- Used Pandas to read, validate, and process transaction data.
-- Implemented rules to identify unusual transaction activity.
-- Developed a Streamlit interface to display flagged transactions.
-- Integrated Groq AI to generate explanations for flagged transactions.
 
-### 2. Errors and Debugging
-- Faced issues while integrating the Groq API.
-- Encountered errors when generating AI explanations.
-- Reviewed the API configuration and error-handling logic.
-- Improved error handling so the application could continue displaying Pandas-based results when AI explanations were unavailable.
+AI tools were used during the development of the Suspicious Transaction Explainer to:
 
-### 3. Final Outcome
-- Transaction detection works using Pandas rules.
-- Flagged transactions are displayed in the Streamlit application.
-- Groq provides explanations when available.
-- AI explanations do not modify transaction flags.
+- Write and improve Python code.
+- Process transaction data using Pandas.
+- Validate CSV files and handle invalid data.
+- Implement rule-based suspicious transaction detection.
+- Develop the Streamlit user interface.
+- Integrate the Groq API for AI-generated explanations.
+- Debug errors and improve exception handling.
 
-### 4. Learning
-- Learned how to use AI tools for coding assistance.
-- Improved Python and Pandas skills.
-- Understood API integration and debugging.
-- Learned the importance of separating rule-based detection from AI-generated explanations.
+### 2. Bug Identified: Groq Model Not Available
+
+**Problem:**
+
+The application initially used the Groq model `llama-3.3-70b-versatile`. According to the project review, this model was discontinued for free API keys, causing problems when requesting AI-generated explanations.
+
+**Original code:**
+
+```python
+model="llama-3.3-70b-versatile"
+```
+
+**Correction:**
+
+The model was changed to `openai/gpt-oss-120b`, as recommended in the project review.
+
+**Updated code:**
+
+```python
+model="openai/gpt-oss-120b"
+```
+
+This change allows the application to use the recommended model instead of the discontinued one.
+
+### 3. Error Handling Improvement
+
+The application was also designed to handle situations where the Groq API is unavailable or returns an error.
+
+For example, when an AI explanation cannot be generated, the application displays an appropriate fallback message.
+
+```python
+except Exception as exc:
+    return (
+        f"AI explanation unavailable ({type(exc).__name__}). "
+        "The Pandas flag remains valid and unchanged."
+    )
+```
+
+This ensures that transaction detection continues to work even if the AI service is unavailable.
+
+### 4. Important Design Principle
+
+- Pandas performs all suspicious transaction detection.
+- The application applies predefined rules to identify unusual transactions.
+- Groq AI only explains transactions that have already been flagged.
+- AI-generated explanations cannot create, remove, or modify transaction flags.
+
+### 5. Testing and Outcome
+
+According to the project review:
+
+- 12 tests passed.
+- 0 tests failed.
+- The Streamlit application opened successfully.
+- The rule-based transaction detection worked.
+- The AI integration was tested using a stand-in AI response.
+
+The live AI response should be verified separately after deployment.
+
+### 6. Learning Outcomes
+
+- Learned to use AI tools for Python development.
+- Improved understanding of Pandas and data validation.
+- Gained experience integrating an external AI API.
+- Learned to identify and fix API model compatibility issues.
+- Understood exception handling and fallback mechanisms.
+- Learned the importance of keeping rule-based decisions separate from AI-generated explanations.
