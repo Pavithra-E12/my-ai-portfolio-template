@@ -11,7 +11,7 @@ Analysts need to identify unusual card transactions and understand why each one 
 - Python
 - Streamlit (`app.py`)
 - Pandas (all validation, rules, counts, totals, averages, and filtering)
-- Groq API (LLM explanations only; model: `llama-3.3-70b-versatile`)
+- Groq API (LLM explanations only; model: `openai/gpt-oss-120b`)
 
 ## Dataset
 
