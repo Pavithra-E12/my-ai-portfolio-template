@@ -1,8 +1,4 @@
 # 2 - AI Coding
-
-
-# 2 - AI Coding
-
 ## Project: Suspicious Transaction Explainer
 
 ### 1. Project Overview
